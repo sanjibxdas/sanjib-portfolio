@@ -486,6 +486,9 @@ to{clip-path:circle(113vmax at 50% var(--core));filter:brightness(1)}}
 .piece .caption{color:#fff;font-weight:570}
 
 /* Services */
+#services article+article{border-top:1px solid var(--rule);padding-top:24px}
+#services article h3{font-size:1.35rem;margin-bottom:12px}
+#services .answer{padding-right:0}
 
 /* FAQ */
 
