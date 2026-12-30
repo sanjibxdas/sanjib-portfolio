@@ -325,7 +325,7 @@
       const q=d===1?p.inner:p.outer;
       const swing=Math.sin(q*Math.PI);
       // Folded panels sit edge-on and behind the center video until the frame clears.
-      b.style.visibility=q>0?'visible':'hidden';
+      b.style.visibility=q>0?'inherit':'hidden';
       b.style.zIndex=3-d;
       const dx=n*q*(mobileView?.67:.98);
       const dy=d*q*.06+.16*swing;
