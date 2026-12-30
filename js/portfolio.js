@@ -57,6 +57,12 @@
         media.replaceChildren(link);
       };
       media.append(video);
+      if(!reduced){
+        video.animate([
+          {transform:'translateY(12px) scale(.97)',opacity:.35},
+          {transform:'none',opacity:1}
+        ],{duration:260,easing:'ease-out'});
+      }
       video.src=url;
       video.play().catch(()=>{});
     }

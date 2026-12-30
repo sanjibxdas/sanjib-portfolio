@@ -197,6 +197,17 @@ body:has(dialog[open]){overflow:hidden}
   .piece:hover .photo{box-shadow:0 20px 48px -10px #000b,0 0 32px #9cc0ff22}
   .piece:hover .photo:after{background:radial-gradient(circle 14rem at var(--px,50%) var(--py,50%),#ffffff24,transparent)}
 }
+.sample{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;
+  transition:opacity .24s ease;pointer-events:none}
+.playing .sample{opacity:1}
+.playing .photo .play{z-index:1}
+.playing .photo:after{inset:auto 0 0;height:4px;background:#e8f2ff!important;border-radius:0;
+  transform:scaleX(var(--played,0));transform-origin:left;transition:transform .2s linear}
+@media(max-width:800px){
+  .film .pieces .piece{scroll-snap-align:center}
+  .film .pieces .piece:first-child{scroll-snap-align:start}
+  .film .pieces .piece:last-child{scroll-snap-align:end}
+}
 .photo .play{background:#0307108c}
 #about .profile{display:inline-block;margin-top:12px;color:#c2d7ff}
 #about blockquote{font-size:clamp(1.32rem,2vw,1.85rem);letter-spacing:-.03em;line-height:1.3;
@@ -476,7 +487,7 @@ to{clip-path:circle(113vmax at 50% var(--core));filter:brightness(1)}}
 
 /* Reel captions */
 .hook{display:block;color:#c0cadc;font-size:.9rem;line-height:1.45;margin-top:4px}
-.piece .caption{color:#fff;font-weight:570}
+.piece .caption{color:#fff;font-size:clamp(1.2rem,1.65vw,1.6rem);font-weight:590;letter-spacing:-.035em}
 
 /* Services */
 #services article+article{border-top:1px solid var(--rule);padding-top:24px}
