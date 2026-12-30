@@ -28,6 +28,9 @@ nav a{padding:10px 0}
 .reading .navcontact{display:block;background:#ededee;color:#090a0b!important;padding:7px 17px;border-radius:30px}
 #sky,#g{position:fixed;inset:0;width:100%;height:100lvh}
 #sky{z-index:0;background:linear-gradient(transparent 35%,#08090ae6 73%,#08090a 97%),url(img/galaxy.webp) center 31% / max(125vw,145svh) auto no-repeat}
+@media(max-width:650px){
+  #sky{background-image:linear-gradient(transparent 35%,#08090ae6 73%,#08090a 97%),url(img/galaxy-mobile.webp)}
+}
 #g{cursor:grab;touch-action:pan-y pinch-zoom;opacity:0;transition:opacity .7s}
 #g:active{cursor:grabbing}
 #sky.drawn{background:none}
