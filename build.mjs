@@ -1,19 +1,26 @@
 import { cpSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const original = 'https://sanjibdas.vercel.app/';
-const source = readFileSync('index.html', 'utf8');
+const isOriginalProject = process.env.VERCEL_PROJECT_PRODUCTION_URL === new URL(original).hostname ||
+  process.env.VERCEL_URL?.startsWith('sanjibdas-');
+// Keep each domain self-canonical until the original deployment is verified.
+const canonical = isOriginalProject ? original : 'https://sanjib.devs.surf/';
+const render = file => readFileSync(file,'utf8').replaceAll(original, canonical);
+const source = render('index.html');
 mkdirSync('dist', {recursive:true});
 for (const entry of ['art','font','img','js','previews','videos','portfolio.css','pages.css',
-                      'mark.svg','robots.txt','sitemap.xml','llms.txt','index.html']) {
+                      'mark.svg']) {
   cpSync(entry, 'dist/' + entry, {recursive:true});
 }
-cpSync('llms.txt','dist/ai.txt');
+for (const file of ['index.html','robots.txt','sitemap.xml','llms.txt']) {
+  writeFileSync('dist/' + file,render(file));
+}
+cpSync('dist/llms.txt','dist/ai.txt');
 for (const image of ['favicon.png','apple-touch-icon.png','sanjib-logo.png']) {
   cpSync('legacy/' + image,'dist/' + image);
 }
 // Preserve Google's existing ownership proofs only on the original Vercel project.
-if (process.env.VERCEL_PROJECT_PRODUCTION_URL === new URL(original).hostname ||
-    process.env.VERCEL_URL?.startsWith('sanjibdas-')) {
+if (isOriginalProject) {
   for (const file of ['google99355ea649a9e279.html','googleeeea9529b606a9ad.html']) {
     cpSync('legacy/' + file,'dist/' + file);
   }
@@ -39,7 +46,7 @@ const gallery = reels.map(([,url,cover,title,hook]) => `
   </article>`).join('');
 
 function page(slug, title, heading, description, content, type) {
-  const url = original + slug;
+  const url = canonical + slug;
   const data = {'@context':'https://schema.org','@graph':[person,site,service,{
     '@type':type,'@id':url+'#webpage',name:title,description,url,isPartOf:home.isPartOf,
     mainEntity:{'@id':slug==='sanjib-das'?person['@id']:service['@id']}
