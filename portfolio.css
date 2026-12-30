@@ -498,5 +498,9 @@ to{clip-path:circle(113vmax at 50% var(--core));filter:brightness(1)}}
 #faq .btn{max-width:100%;white-space:normal;text-align:center}
 
 /* Footer */
+footer{font-size:.93rem;color:#bcc4d4;border-top:1px solid var(--rule);text-align:center}
+footer nav{flex-wrap:wrap;gap:18px;justify-content:center}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:800px){footer{flex-direction:column;justify-content:center;gap:8px}}
 
 /* Package comparison */
