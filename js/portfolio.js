@@ -241,7 +241,12 @@
   let position=scrollY,previous=0,way=0,headerLost=false;
   for(const b of cards){
     const work=all('.piece').find(item=>item.querySelector('img').getAttribute('src')==='art/'+b.dataset.shot);
-    const img=new Image();img.alt='';img.src=work.querySelector('img').src;b.prepend(img);
+    const img=new Image();
+    img.alt='';
+    img.decoding='async';
+    img.fetchPriority='low';
+    img.src=work.querySelector('img').src;
+    b.prepend(img);
     b.onclick=()=>{
       visible=all('.piece');
       openViewer(work);
