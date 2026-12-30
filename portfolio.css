@@ -449,6 +449,20 @@ to{clip-path:circle(113vmax at 50% var(--core));filter:brightness(1)}}
 #showcase .screen img{object-position:50% 43%}
 
 /* Hero copy */
+#top h1{font-size:clamp(3rem,min(13vw,11svh),7rem)}
+#top .byline{font-size:1rem;color:#c3ccda;margin-top:10px}
+#top .lead{max-width:32em;color:white;line-height:1.35;margin-top:22px;font-weight:510}
+#top .actions{flex-wrap:wrap;gap:12px}
+@media(max-width:800px){
+  #top .byline{font-size:.94rem}
+  #top .lead{max-width:23em}
+  #top .intro .btn{padding-inline:14px}
+}
+@media(max-height:540px){
+  #top h1{font-size:2.6rem}
+  #top .byline,#top .lead,#top .actions{margin-top:10px}
+  #top .lead{font-size:1rem}
+}
 
 /* Mobile shortcuts */
 
