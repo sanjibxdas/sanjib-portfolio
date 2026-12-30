@@ -491,6 +491,11 @@ to{clip-path:circle(113vmax at 50% var(--core));filter:brightness(1)}}
 #services .answer{padding-right:0}
 
 /* FAQ */
+#faq{background:#0c0f16;border:1px solid var(--rule);border-radius:26px;padding:clamp(20px,4vw,52px)}
+#faq:before{display:none}
+#faq .answer{color:#e0e5ef;padding-right:0}
+#faq p{color:#e0e5ef}
+#faq .btn{max-width:100%;white-space:normal;text-align:center}
 
 /* Footer */
 
