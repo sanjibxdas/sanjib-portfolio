@@ -446,7 +446,7 @@ to{clip-path:circle(113vmax at 50% var(--core));filter:brightness(1)}}
 .gallery{max-width:960px}
 @media(max-width:480px){.rates summary{gap:8px}.rates .cost{font-size:.95rem}}
 
-@media(min-width:801px){.gallery{max-width:1180px}.film .pieces{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(min-width:801px){.gallery{max-width:960px}.film .pieces{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:38px}}
 #showcase .screen img{object-position:50% 43%}
 
 /* Hero copy */
