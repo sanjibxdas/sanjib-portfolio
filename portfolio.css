@@ -321,13 +321,13 @@ html.paused *,html.paused *:before,html.paused *:after{animation:none!important;
 
 /* The viewport pins during the flight. All scroll distances use native layout. */
 #voyage{position:relative}
-.flying #voyage{height:565svh}
-.flying #top{position:sticky;top:0;height:100svh;min-height:0}
+
+
 #reveal{position:absolute;top:409svh;pointer-events:none}
 #tunnel{display:none}
 #bar .progress{opacity:.45}
 #bar{transition:background .3s,opacity .38s}
-#bar.falling:not(:focus-within):not(.open){opacity:0;pointer-events:none}
+
 #bar.falling .navcontact{display:block}
 .interlude,#showcase{position:absolute;inset:0;pointer-events:none;display:grid;place-items:center;visibility:hidden}
 .interlude p{grid-area:1/1;width:92%;font-size:clamp(2rem,4.55vw,5.2rem);font-weight:570;line-height:1.08;letter-spacing:-.044em;color:white;text-shadow:0 0 40px #020308,0 0 8px #000;text-wrap:balance}
@@ -377,10 +377,10 @@ html.paused h2.assemble{opacity:1}
 #dawn u{position:absolute;inset:0;animation:round 1.5s .69s linear infinite}#dawn u:before{content:"";position:absolute;inset:-32px;background:radial-gradient(circle 32px at 50% 33px,#fff 0 6%,#ffffffa6 12%,#ffffff2e 34%,#fff0);animation:head .64s .05s both}
 @keyframes round{to{transform:rotate(360deg)}}@keyframes head{0%{transform:none;animation-timing-function:cubic-bezier(.42,0,1,1)}46.9%{transform:rotate(180deg);animation-timing-function:cubic-bezier(0,0,.58,1)}100%{transform:rotate(360deg)}}
 /* The opening ring and the camera share a center. */
-#dawn{z-index:15;background:var(--bg)}
+#dawn{z-index:0;background:transparent}
 #dawn div{top:var(--core,33.5svh)}
-.burst{z-index:16}
-.opening #bar,.opening main,.opening footer{visibility:hidden}
+.burst{z-index:0;pointer-events:none}
+main{z-index:1}
 .opening #sky{visibility:hidden}
 #sky.forming{animation:form-sky 1.38s cubic-bezier(.18,.72,.21,1) both}
 @keyframes form-sky{from{clip-path:circle(0 at 50% var(--core));filter:brightness(2.3)}
