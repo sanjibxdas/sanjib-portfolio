@@ -1,103 +1,93 @@
 <!doctype html>
 <html lang="en-IN">
-  <head>
-    <!-- Basic setup -->
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08090a"><meta name="referrer" content="no-referrer">
+<title>Sanjib Das — AI UGC Video Creator</title>
+<meta name="description" content="I’m Sanjib Das, an AI UGC video creator based in Kolkata, India. Watch my reels, explore video packages and request two free ideas for your product.">
+<link rel="icon" href="mark.svg"><link rel="preload" href="font/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/galaxy.webp">
+<link rel="preload" as="image" href="art/christmas.jpg">
+<link rel="stylesheet" href="portfolio.css">
+<script>
+if(!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+  document.documentElement.classList.add('opening');
+  setTimeout(()=>document.documentElement.classList.remove('opening'),3400);
+}
+</script>
+<script defer src="js/dawn.js"></script>
+<script defer src="js/galaxy.js"></script><script defer src="js/words.js"></script><script defer src="js/line.js"></script><script defer src="js/fall.js"></script><script defer src="js/journey.js"></script><script defer src="js/portfolio.js"></script>
+</head>
+<body>
+<div id="dawn" aria-hidden="true"><div><i><b></b></i><i><b></b></i><u></u></div></div>
+<a class="skip" href="#work">Skip to work</a>
+<div id="sky"><canvas id="g" aria-hidden="true"></canvas></div>
+<canvas id="tunnel" aria-hidden="true"></canvas>
+<header id="bar"><a class="mark" aria-label="Sanjib Das home" href="#top"><img src="mark.svg" alt="" width="55" height="37"></a>
+<nav id="navigation" aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a class="navcontact" href="#contact">Contact</a></nav>
+<div class="tools"><button id="pause" aria-label="Pause motion" title="Pause motion"><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg></button>
+<button id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><i></i><i></i></button></div>
+<div class="progress" aria-hidden="true"></div></header>
+<main>
+<div id="voyage"><section id="top">
+<div class="intro">
+<h1>Sanjib Das</h1>
+<p class="lead">AI UGC video creator <span>based in Kolkata, India.</span></p>
+<div class="actions"><a class="btn big primary" href="#work">Watch my videos</a><a class="btn" href="#contact">Get in touch</a></div>
+<p class="available">Available for freelance projects</p>
+</div>
+<a class="cue" aria-label="Scroll into the galaxy" href="#reveal"></a>
+<div class="interlude" aria-hidden="true"><p>Nothing to see here.</p><p>Give me three seconds.</p></div>
+<div id="showcase" inert>
+<div id="fan">
+<button data-shot="facelove.jpg" aria-haspopup="dialog" aria-label="Play FACELOVE"><i class="play"></i></button>
+<button data-shot="christmas.jpg" aria-haspopup="dialog" aria-label="Play Christmas side-eye"><i class="play"></i></button>
+<button data-shot="1.jpg" aria-haspopup="dialog" aria-label="Play Skincare routine"><i class="play"></i></button>
+</div>
+<div class="punch"><h2>That’s the hook.</h2><p>Pick a video to see how I open an AI UGC ad.</p></div>
+</div>
+</section><span id="reveal"></span></div>
+<div class="wrap">
+<section class="area" id="work">
+<div class="heading"><h2>AI UGC videos</h2>
+<p>A Christmas reaction, a FACELOVE demo and three skincare stories. Tap a reel to watch.</p></div>
 
-    <!-- Primary SEO -->
-    <title>Sanjib Das Portfolio | Graphic Designer & AI Ads Creator</title>
-    <meta
-      name="description"
-      content="Sanjib Das is a graphic designer and AI ads creator from Kolkata, India. Explore AI UGC ads, product creatives, YouTube thumbnails, and social media designs."
-    />
-    <meta name="author" content="Sanjib Das" />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
-    <link rel="canonical" href="https://sanjibdas.vercel.app/" />
+<div class="gallery"><section class="collection film"><h3>Featured reels</h3><div class="pieces"><button class="piece" data-url="videos/christmas.mp4" data-kind="AI UGC" aria-haspopup="dialog" aria-label="Play Christmas side-eye"><span class="photo"><img src="art/christmas.jpg" alt="A dark-haired presenter holds an earbud microphone and looks into the camera." loading="lazy" decoding="async"><i class="play" aria-hidden="true"></i></span><span class="caption">Christmas side-eye</span></button><button class="piece" data-url="videos/facelove.mp4" data-kind="AI UGC" aria-haspopup="dialog" aria-label="Play FACELOVE"><span class="photo"><img src="art/facelove.jpg" alt="A presenter shows the FACELOVE skincare stick beside her cheek." loading="lazy" decoding="async"><i class="play" aria-hidden="true"></i></span><span class="caption">FACELOVE</span></button><button class="piece" data-url="https://sanjibdas.eu.cc/videos/ai-ugc-ad-1.mp4" data-kind="AI UGC Ads" aria-haspopup="dialog" aria-label="Play Skincare routine"><span class="photo"><img src="art/1.jpg" alt="A creator introduces a cleanser with a pump bottle." loading="lazy" decoding="async"><i class="play" aria-hidden="true"></i></span><span class="caption">Skincare routine</span></button><button class="piece" data-url="https://sanjibdas.eu.cc/videos/ai-ugc-ad-2.mp4" data-kind="AI UGC Ads" aria-haspopup="dialog" aria-label="Play The cleanser test"><span class="photo"><img src="art/2.jpg" alt="A creator explains how the cleanser feels after use." loading="lazy" decoding="async"><i class="play" aria-hidden="true"></i></span><span class="caption">The cleanser test</span></button><button class="piece" data-url="https://sanjibdas.eu.cc/videos/ugc-3.mp4" data-kind="AI UGC Ads" aria-haspopup="dialog" aria-label="Play First impressions"><span class="photo"><img src="art/11.jpg" alt="A creator shares her experience with a skincare product." loading="lazy" decoding="async"><i class="play" aria-hidden="true"></i></span><span class="caption">First impressions</span></button></div></section></div>
+</section>
+<section class="area split" id="about"><div><h2>About me</h2><p class="location">Kolkata, West Bengal, India</p></div>
+<div class="copy"><p>I’m Sanjib Das. I create realistic AI UGC videos for brands around the world.</p>
+<p>I start with a question someone might ask before buying. For a cleanser, it might be “Will my skin feel tight after I wash my face?” That question gives the video its opening line and tells me what to show next.</p>
+<p>I write the script, direct the AI presenter and edit the voiceover and captions. I pay attention to the little pauses and changes in tone that make a video feel like a conversation.</p></div>
 
-    <!-- Open Graph / Facebook / WhatsApp / LinkedIn -->
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Sanjib Das Portfolio" />
-    <meta property="og:title" content="Sanjib Das Portfolio | AI Ads & Graphic Design" />
-    <meta
-      property="og:description"
-      content="View Sanjib Das portfolio: AI UGC ads, product creatives, YouTube thumbnails, and social media designs for brands and creators."
-    />
-    <meta property="og:url" content="https://sanjibdas.vercel.app/" />
-    <meta property="og:image" content="https://sanjibdas.vercel.app/sanjib-logo.png" />
-    <meta property="og:image:alt" content="Sanjib Das Portfolio logo" />
-    <meta property="og:locale" content="en_IN" />
+</section>
+<section class="area split" id="services"><div><h2>Services</h2><p class="location">What goes into your AI UGC video</p></div><div><details><summary>Hooks and scripts</summary><div class="answer"><p>I turn your brief into a short script built around one product benefit. I can write different opening lines so you can test which one connects with your audience.</p></div></details><details><summary>AI presenter videos</summary><div class="answer"><p>I plan how the AI presenter speaks and shows your product on camera. The format might be a first impression, a quick demonstration or a step in a daily routine.</p></div></details><details><summary>Editing and captions</summary><div class="answer"><p>I time the cuts, voiceover and captions so the story is easy to follow with or without sound. I close with a clear next step for the viewer.</p></div></details></div></section>
+<section class="area" id="pricing"><div class="heading"><h2>Pricing</h2><p>The ₹699 trial includes one 8–12 second AI UGC video, one revision and delivery in 48 hours.</p></div>
 
-    <!-- Twitter / X Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Sanjib Das Portfolio | Graphic Designer & AI Ads Creator" />
-    <meta
-      name="twitter:description"
-      content="Explore Sanjib Das portfolio featuring AI UGC ads, product creatives, YouTube thumbnails, and social media designs."
-    />
-    <meta name="twitter:image" content="https://sanjibdas.vercel.app/sanjib-logo.png" />
-
-    <!-- Icons -->
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta name="theme-color" content="#0a0a0a" />
-
-    <!-- Structured Data for Google -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "Person",
-            "@id": "https://sanjibdas.vercel.app/#person",
-            "name": "Sanjib Das",
-            "url": "https://sanjibdas.vercel.app/",
-            "jobTitle": "Graphic Designer and AI Ads Creator",
-            "description": "Sanjib Das is a graphic designer and AI ads creator from Kolkata, India. He creates AI UGC ads, product creatives, YouTube thumbnails, and social media designs.",
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": "Kolkata",
-              "addressRegion": "West Bengal",
-              "addressCountry": "India"
-            },
-            "sameAs": [
-              "https://github.com/snjibz"
-              /*
-              TODO: Add other profiles later when available:
-              "https://www.instagram.com/designs.sanjib",
-              "https://www.linkedin.com/in/designes-sanjib"
-              */
-            ]
-          },
-          {
-            "@type": "WebSite",
-            "@id": "https://sanjibdas.vercel.app/#website",
-            "name": "Sanjib Das Portfolio",
-            "url": "https://sanjibdas.vercel.app/",
-            "publisher": {
-              "@id": "https://sanjibdas.vercel.app/#person"
-            }
-          },
-          {
-            "@type": "WebPage",
-            "@id": "https://sanjibdas.vercel.app/#webpage",
-            "name": "Sanjib Das Portfolio | Graphic Designer & AI Ads Creator",
-            "url": "https://sanjibdas.vercel.app/",
-            "description": "Sanjib Das portfolio featuring AI UGC ads, product creatives, YouTube thumbnails, and social media designs.",
-            "isPartOf": {
-              "@id": "https://sanjibdas.vercel.app/#website"
-            },
-            "about": {
-              "@id": "https://sanjibdas.vercel.app/#person"
-            }
-          }
-        ]
-      }
-    </script>
-  </head>
-
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
-</html>
+<div class="plans"><div class="rates"><details name="plan"><summary><span>AI UGC trial</span><span class="cost">₹699</span></summary><div class="answer"><p>Try one short video before committing to a series.</p><ul><li>1 AI UGC video, 8–12 seconds</li><li>1 opening hook</li><li>1 revision</li><li>48-hour delivery</li></ul><a href="https://wa.me/918100146879?text=Hi%20Sanjib%2C%20I%E2%80%99m%20interested%20in%20the%20AI%20UGC%20trial%20package%20%28%E2%82%B9699%29.%20Here%20is%20my%20product%20link.%20" target="_blank" rel="noopener">Discuss this package on WhatsApp</a></div></details>
+<details name="plan"><summary><span>3 AI UGC videos</span><span class="cost">₹2,499</span></summary><div class="answer"><p>Test three ways to introduce the same product.</p><ul><li>3 different hooks</li><li>Scripts tailored to your product</li><li>2 revisions</li><li>Delivery in 4–5 days</li></ul><a href="https://wa.me/918100146879?text=Hi%20Sanjib%2C%20I%E2%80%99m%20interested%20in%20the%203%20AI%20UGC%20videos%20package%20%28%E2%82%B92%2C499%29.%20Here%20is%20my%20product%20link.%20" target="_blank" rel="noopener">Discuss this package on WhatsApp</a></div></details>
+<details name="plan"><summary><span>6 AI UGC videos</span><span class="cost">₹4,999</span></summary><div class="answer"><p>Explore different reasons someone might choose your product.</p><ul><li>Multiple opening hooks</li><li>Scripts covering different product benefits</li><li>2 revisions</li><li>Delivery in 7–8 days</li></ul><a href="https://wa.me/918100146879?text=Hi%20Sanjib%2C%20I%E2%80%99m%20interested%20in%20the%206%20AI%20UGC%20videos%20package%20%28%E2%82%B94%2C999%29.%20Here%20is%20my%20product%20link.%20" target="_blank" rel="noopener">Discuss this package on WhatsApp</a></div></details>
+<details name="plan"><summary><span>10 AI UGC videos</span><span class="cost">₹7,999/month</span></summary><div class="answer"><p>Keep a steady schedule of new videos each month.</p><ul><li>10 short AI UGC videos per month</li><li>Opening hooks and calls to action</li><li>Weekly creative direction</li><li>Priority delivery</li></ul><a href="https://wa.me/918100146879?text=Hi%20Sanjib%2C%20I%E2%80%99m%20interested%20in%20the%2010%20AI%20UGC%20videos%20package%20%28%E2%82%B97%2C999%2Fmonth%29.%20Here%20is%20my%20product%20link.%20" target="_blank" rel="noopener">Discuss this package on WhatsApp</a></div></details>
+</div></div>
+<p class="aside">Need a different number of videos? <a href="#contact">Ask for a custom package</a></p>
+</section>
+<section class="area split questions" id="faq"><div><h2>Getting started</h2><p class="location">Send a product link for two free ad ideas.</p><a class="btn primary" href="https://wa.me/918100146879?text=Hi%20Sanjib%2C%20I%27d%20like%20two%20free%20AI%20UGC%20ad%20angles.%20Here%27s%20my%20brand%20or%20product%20link%3A%20" rel="noopener" target="_blank">Get two free ad ideas</a></div><div><details><summary>What do I get for free?</summary><div class="answer"><p>Send a link to your website, product or Instagram. I’ll suggest two ways to open your AI UGC video. The free offer covers the ideas. Production starts with a paid trial.</p></div></details><details><summary>How does the trial work?</summary><div class="answer"><p>Choose an idea and confirm the ₹699 trial. I’ll make one 8–12 second AI UGC video within 48 hours. You get one revision and can decide afterward whether you need more versions.</p></div></details><details><summary>Can I request a custom package?</summary><div class="answer"><p>Yes. Tell me about the audience, product, budget and deadline. I’ll suggest how many AI UGC videos and opening variations fit your budget.</p></div></details><details><summary>Do you work internationally?</summary><div class="answer"><p>Yes. I’m based in Kolkata, West Bengal, India and work with clients worldwide. International payment options are available on request.</p></div></details></div></section>
+</div>
+<section id="contact">
+<h2>Let’s make your next video.</h2>
+<p>Send me your product link. I’ll suggest two AI UGC ideas for free.</p>
+<div class="actions"><button class="btn big primary" id="brief">Start a project</button></div>
+<div class="direct"><a href="mailto:sanjibz.ai@gmail.com">sanjibz.ai@gmail.com</a><a href="https://wa.me/918100146879" target="_blank" rel="noopener">WhatsApp · +91 81001 46879</a></div>
+</section></main>
+<footer><a href="#top">Sanjib Das</a><nav aria-label="Social links"><a href="https://www.instagram.com/sanjibxai">Instagram</a><a href="https://github.com/sanjibxdas">GitHub</a></nav><a href="#top">Back to top</a></footer>
+<dialog id="viewer" aria-labelledby="caption"><div class="viewerbar"><div><h2 id="caption"></h2><p id="type"></p></div><button class="close" aria-label="Close preview" autofocus>×</button></div>
+<div id="media"></div><div id="filmstrip" aria-label="Browse projects"></div>
+<div id="controls"><button id="prev">Previous</button><span aria-live="polite" id="position"></span><button id="next">Next</button></div></dialog>
+<dialog id="inquiry" aria-labelledby="brief-title"><div class="viewerbar"><h2 id="brief-title">Start a project</h2><button class="close" aria-label="Close">×</button></div>
+<form id="message"><label>Your name<input name="client" required autocomplete="name"></label>
+<label><span id="brand-label">Product or Instagram link</span><input name="brand" placeholder="Website or Instagram"></label>
+<label>AI UGC request<select name="service"><option>Two free ad ideas</option><option>AI UGC trial · ₹699</option><option>3 AI UGC videos · ₹2,499</option><option>6 AI UGC videos · ₹4,999</option><option>10 AI UGC videos · ₹7,999/month</option><option>Custom AI UGC package</option></select></label>
+<label><span id="details-label">Project details</span><textarea name="details" required rows="3" placeholder="Your product, goals and timeline"></textarea></label>
+<p>Choose where to review and send your message.</p>
+<div class="actions"><button class="btn primary" value="mail">Email draft</button><button class="btn" value="wa">WhatsApp draft</button></div>
+</form></dialog>
+</body></html>
