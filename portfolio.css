@@ -184,8 +184,8 @@ body:has(dialog[open]){overflow:hidden}
 #bar .navcontact,.reading .navcontact{padding:9px 20px;color:#0b0b0e!important;line-height:1.4;background:#f2f3f6;border-radius:99px}
 .heading p,summary,.aside,.split p,.split li,.plans li,.collection h3,.caption{ text-shadow:0 2px 16px #000,0 1px 3px #08090a }
 .split,.plans{position:relative;isolation:isolate}
-.split:before,.plans:before{content:"";position:absolute;z-index:-1;pointer-events:none;inset:0 -8%;background:radial-gradient(ellipse 68% 58% at 68% 50%,#08090af0 5%,#08090ab5 50%,transparent 100%)}
-.plans:before{inset:-75px -10%;background:radial-gradient(ellipse closest-side,#08090af0 40%,transparent 120%)}
+.split:before,.plans:before{content:"";position:absolute;z-index:-1;pointer-events:none;inset:0 -4%;background:radial-gradient(ellipse 68% 58% at 68% 50%,#08090af0 5%,#08090ab5 50%,transparent 100%)}
+.plans:before{inset:-75px -4%;background:radial-gradient(ellipse closest-side,#08090af0 40%,transparent 120%)}
 .collection{position:relative}
 .collection+.collection{margin-top:0}
 .collection:has(~.collection:not([hidden])){margin-bottom:clamp(64px,9vw,122px)}
