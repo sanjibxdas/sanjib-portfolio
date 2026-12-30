@@ -591,19 +591,25 @@
     glReady=!!G?.gl;update();scheduleOpening();sky.classList.add('live');
     setTimeout(()=>{if(sky.classList.contains('live'))sky.classList.add('drawn')},800);
     if(G?.gl && typeof words==='function' && 'IntersectionObserver' in window){
-      const lettering=words();if(lettering)dust=lettering;
+      const lettering=words();if(!lettering)return;
+      dust=lettering;
       const heads=new IntersectionObserver(entries=>{
         for(const entry of entries) {
           if(!entry.isIntersecting)continue;
           const h=entry.target;
           heads.unobserve(h);
-          if(reduced||!lettering||document.hidden)continue;
-          h.classList.add('assemble');
+          if(reduced||document.hidden){h.classList.remove('assemble');continue;}
           lettering.show(h,true);
           setTimeout(()=>{h.classList.remove('assemble');lettering.forget(h)},1900);
         }
-      },{threshold:.72});
-      all('.wrap h2,#contact h2').forEach(el=>heads.observe(el));
+      },{threshold:0});
+      // Prepare offscreen text before its first visible frame. Leave already readable headings alone.
+      all('.wrap h2,#contact h2').forEach(el=>{
+        const rect=el.getBoundingClientRect();
+        if(rect.top<innerHeight && rect.bottom>0)return;
+        el.classList.add('assemble');
+        heads.observe(el);
+      });
     }
   }});
   if(G){
