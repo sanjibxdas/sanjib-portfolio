@@ -504,3 +504,19 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:800px){footer{flex-direction:column;justify-content:center;gap:8px}}
 
 /* Package comparison */
+#pricing .plans{display:grid;grid-template-columns:minmax(0,1fr);max-width:none;gap:20px}
+.plan{position:relative;display:flex;flex-direction:column;padding:26px 22px 22px;
+  background:linear-gradient(140deg,#161a23,#0c0f15 75%);border:1px solid var(--rule);border-radius:22px}
+.plan:first-child{border-color:#accaff;background:linear-gradient(145deg,#202e48,#10141e 70%)}
+.starter{position:absolute;top:0;transform:translateY(-50%);padding:4px 14px;border-radius:24px;
+  background:#cee1ff;color:#091222;font-size:.875rem;font-weight:620}
+.plan h3{font-size:1.16rem;font-weight:510;color:#dce3ef}
+.plan .price{font-size:2.5rem;font-weight:590;color:white;letter-spacing:-.05em;margin-top:6px}
+.plan ul{margin:14px 0 20px;padding:14px 0 0;list-style:none;border-top:1px solid var(--rule)}
+.plan li,.plan ul+p{font-size:1rem;line-height:1.4;color:#d2daea;padding:5px 0}
+.plan ul+p{margin:-12px 0 15px;color:white}
+.plan .btn{width:100%;margin-top:auto;padding:0 8px;font-size:.96rem;height:48px}
+.plan:first-child .btn{background:#eef5ff;color:#0c1320}
+@media(min-width:650px){#pricing .plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1180px){#pricing .plans{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  .plan{padding-inline:17px}.plan li:nth-child(3){min-height:55px}}
