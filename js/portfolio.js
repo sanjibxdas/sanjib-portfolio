@@ -41,6 +41,12 @@
       video.poster=original.src;
       video.playsInline=true;
       video.controls=true;
+      video.addEventListener('loadedmetadata',()=>{
+        if(!video.isConnected || !Number.isFinite(video.duration))return;
+        const seconds=Math.round(video.duration);
+        const duration=Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
+        $('#type').textContent=item.dataset.kind+' · '+duration;
+      },{once:true});
       video.setAttribute('aria-label',$('#caption').textContent);
       video.onerror=()=>{
         const link=document.createElement('a');
@@ -94,6 +100,7 @@
   };
   for(const d of [viewer,inquiry]) {
     d.querySelector('.close').onclick=()=>d.close();
+    d.addEventListener('cancel',()=>d.close());
     d.onclick=ev=>{
       if(ev.target!==d)return;
       const r=d.getBoundingClientRect();
