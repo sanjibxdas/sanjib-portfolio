@@ -33,11 +33,40 @@
 <meta name="twitter:description" content="Watch five AI UGC reels and get two free video ideas for your product.">
 <meta name="twitter:image" content="https://sanjib.devs.surf/img/share-card.jpg">
 <meta name="twitter:image:alt" content="Three AI UGC reel stills against a galaxy backdrop.">
+<!-- Let the first screen paint during the stylesheet request. -->
+<style id="first-screen">
+  @layer initial {
+  img,canvas{max-width:100%}body{overflow-x:clip}
+  html{background:#08090a;color:white;font-family:system-ui,sans-serif}
+  body{margin:0}
+  #sky,#dawn,.quick,.skip,.cue,#menu{display:none}
+  #bar{position:fixed;display:flex;align-items:center;justify-content:space-between;inset:0 0 auto;padding:12px 5vw;background:#08090a}
+  #bar a{color:white;margin-right:12px}#bar button{color:white;background:none;border:0}
+  @media(max-width:800px){#bar nav{display:none}#bar.open nav{display:grid}#menu{display:inline-block}#menu:after{content:'Menu'}}
+  #top{display:flex;align-items:end;justify-content:center;text-align:center;
+    min-height:100svh;box-sizing:border-box;padding:0 16px 9svh}
+  .intro h1{font-size:clamp(3rem,min(13vw,11svh),7rem);letter-spacing:-.06em;line-height:1.09;margin:0}
+  .byline{font-size:1rem;margin:10px 0 0;color:#c3ccda}
+  .lead{font-size:clamp(1.125rem,1.78vw,1.625rem);max-width:32em;margin:22px auto 0;line-height:1.35;text-wrap:balance}
+  .actions{display:flex;justify-content:center;flex-wrap:wrap;margin-top:4.4svh;gap:12px}
+  .actions a{display:grid;place-items:center;padding:0 20px;height:50px;background:#191b20;
+    color:white;border-radius:30px;text-decoration:none}
+  .actions .primary{color:#08090a;background:#ebebed}
+  @media(max-width:800px){
+    #top{padding-bottom:calc(72px + 5svh + env(safe-area-inset-bottom))}
+    .lead{font-size:clamp(1rem,4.65vw,1.25rem);max-width:23em}
+    .byline{font-size:.94rem}
+    .actions a{padding:0 14px}
+  }
+  }
+</style>
 <link rel="icon" href="mark.svg"><link rel="preload" href="font/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="img/galaxy-mobile.webp" media="(max-width: 650px)">
 <link rel="preload" as="image" href="img/galaxy.webp" media="(min-width: 651px)">
 
-<link rel="stylesheet" href="portfolio.css">
+<link rel="stylesheet" href="portfolio.css" media="print" fetchpriority="high"
+      onload="this.media='all';document.getElementById('first-screen')?.remove()">
+<noscript><link rel="stylesheet" href="portfolio.css"></noscript>
 <script>
 if(!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches){
   document.documentElement.classList.add('opening');
