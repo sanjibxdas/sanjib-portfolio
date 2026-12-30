@@ -1,0 +1,12 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node build.mjs",
+  "outputDirectory": "dist",
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/sanjib-das", "destination": "/sanjib-das.html" },
+    { "source": "/works", "destination": "/works.html" },
+    { "source": "/pricing", "destination": "/pricing.html" }
+  ]
+}

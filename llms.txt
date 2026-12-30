@@ -4,12 +4,12 @@
 
 ## Portfolio
 
-- [Selected work](https://sanjib.devs.surf/#work): Six AI presenter videos covering lifestyle, beauty and skincare.
-- [About Sanjib](https://sanjib.devs.surf/#about): How a buyer’s question becomes a video script.
-- [Services](https://sanjib.devs.surf/#services): Hooks, scripts, AI presenter direction, editing and captions.
+- [Selected work](https://sanjibdas.vercel.app/works): Six AI presenter videos covering lifestyle, beauty and skincare.
+- [About Sanjib](https://sanjibdas.vercel.app/sanjib-das): How a buyer’s question becomes a video script.
+- [Services](https://sanjibdas.vercel.app/#services): Hooks, scripts, AI presenter direction, editing and captions.
 
 ## Working together
 
-- [Current prices](https://sanjib.devs.surf/#pricing): Trial, multi-video packages and monthly production in Indian rupees.
-- [Frequently asked questions](https://sanjib.devs.surf/#faq): Free ideas, trial terms, custom packages and international enquiries.
-- [Contact](https://sanjib.devs.surf/#contact): Request two free ad ideas or send a project brief.
+- [Current prices](https://sanjibdas.vercel.app/pricing): Trial, multi-video packages and monthly production in Indian rupees.
+- [Frequently asked questions](https://sanjibdas.vercel.app/#faq): Free ideas, trial terms, custom packages and international enquiries.
+- [Contact](https://sanjibdas.vercel.app/#contact): Request two free ad ideas or send a project brief.

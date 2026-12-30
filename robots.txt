@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sanjib.devs.surf/sitemap.xml
+Sitemap: https://sanjibdas.vercel.app/sitemap.xml

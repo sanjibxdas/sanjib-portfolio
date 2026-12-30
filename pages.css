@@ -1,0 +1,12 @@
+body{background:linear-gradient(#08090a88,#08090a 24rem),url(img/galaxy.webp) center -22rem / 68rem auto no-repeat,#08090a}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 6vw;background:#08090ae0}
+header nav{gap:clamp(12px,3vw,32px)}
+header a{font-size:1rem;text-decoration:none}
+main.wrap{pointer-events:auto;padding:clamp(54px,10vw,110px) 0 80px}
+.wrap h1{text-align:center;font-size:clamp(2.3rem,8vw,6.5rem);white-space:normal;text-shadow:0 2px 20px #000}
+.wrap .area{padding-block:50px}
+#faq{padding-inline:clamp(18px,4vw,48px)}
+.reels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:36px 26px;margin:52px auto;max-width:1000px}
+.reels video{display:block;width:100%;aspect-ratio:9/16;object-fit:contain;border-radius:16px;background:black}
+.reels h2{font-size:1.45rem;letter-spacing:-.03em;margin:14px 0 6px}
+.reels p{font-size:1rem}
