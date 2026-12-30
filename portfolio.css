@@ -482,6 +482,8 @@ to{clip-path:circle(113vmax at 50% var(--core));filter:brightness(1)}}
 }
 
 /* Reel captions */
+.hook{display:block;color:#c0cadc;font-size:.9rem;line-height:1.45;margin-top:4px}
+.piece .caption{color:#fff;font-weight:570}
 
 /* Services */
 
