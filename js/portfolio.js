@@ -194,6 +194,22 @@
   // Take the full trip from the hero. The header remains a direct shortcut.
   let cruiseId=0;
   function stopCruise(){cancelAnimationFrame(cruiseId);cruiseId=0}
+  function goHome(event){
+    if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)return;
+    event.preventDefault();
+    stopCruise();
+    toggleMenu(false);
+    history.replaceState(null,'','#top');
+    // The hero is sticky during the flight. Its top is not the document origin.
+    scrollTo({top:0,behavior:'instant'});
+    position=0;
+    cancelAnimationFrame(raf);
+    paint(performance.now());
+    title.tabIndex=-1;
+    title.focus({preventScroll:true});
+  }
+  all('a[href="#top"]').forEach(link=>link.addEventListener('click',goHome));
+
   function flyToWork(event){
     if(reduced||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
     event.preventDefault();
