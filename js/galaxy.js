@@ -149,7 +149,7 @@ function drag(px,py) {
   }
   grip={x:px,y:py};
 }
-const draw=()=>{if(!s)return;const n=s.color<.5?'quiet':'galaxy',[url,zoom,mid,high]=STILL[n];if(!I[n]){I[n]=new Image();I[n].onload=draw;I[n].src=matchMedia('(max-width:650px)').matches ? url.replace('.webp','-mobile.webp') : url}if(!I[n].naturalWidth)return;
+const draw=()=>{if(!s)return;const n=s.color<.5?'quiet':'galaxy',[url,zoom,mid,high]=STILL[n];if(!I[n]){I[n]=new Image();I[n].onload=draw;I[n].src=url}if(!I[n].naturalWidth)return;
 const f=s.zoom/zoom,b=me.build,a=s.wy-s.wh/2,z=s.wy+s.wh/2,t=Math.max(1,z-a+140);x.setTransform(k,0,0,k,0,0);x.fillStyle='#08090a';x.fillRect(0,0,W,H);x.globalAlpha=(shade()?.7:1)*Math.min(1,me.light*s.stars*(n==='quiet'?2:1)*(b?.12+.88*Math.max(b.all,b.core*.5+Math.min(.4,(b.spots||[]).length*.05)):1));x.save();x.translate(s.sx,s.sy);if(n==="galaxy")x.rotate(tilt+(me.cameraTilt||0));x.drawImage(I[n],-600*f,-mid*f,1200*f,high*f);x.restore();x.globalAlpha=1;
 const g=x.createLinearGradient(0,a-70,0,z+70);for(const[p,o]of[[0,0],[100/t,hush(s.calm)],[1-100/t,hush(s.calm)],[1,0]])g.addColorStop(Math.min(1,Math.max(0,p)),`rgba(8,9,10,${o})`);x.fillStyle=g;x.fillRect(0,a-70,W,t);if(!said){said=true;ready()}};
 const sit=o=>{s=o;draw()},me={energy:0,light:1,spin:0,build:null,still:true,small:1,draw,wake:draw,sit,go:sit,pour:sit,size(w,h,r){W=w;H=h;k=r;canvas.width=Math.max(1,Math.round(w*r));canvas.height=Math.max(1,Math.round(h*r));draw()},spot:p=>[s.sx+p[0]*s.zoom,s.sy+p[1]*s.zoom*Math.sin(s.above)],ring:no,lean:no,turn:no,at:no,touch:drag,release(){grip=null},step:no,stop(){s=null}};return me}
