@@ -526,3 +526,24 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 @media(min-width:650px){#pricing .plans{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1180px){#pricing .plans{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
   .plan{padding-inline:17px}.plan li:nth-child(3){min-height:55px}}
+
+/* Keep the closing headline below the fixed bar at the end of a phone scroll. */
+@media(max-width:650px) and (orientation:portrait){
+  #contact{background:linear-gradient(transparent,rgba(8,9,10,.58) 17%,rgba(8,9,10,.32) 55%,transparent);height:auto;min-height:calc(100svh - 192px);padding-block:100px clamp(20px,4svh,42px)}
+  #contact h2{font-size:clamp(36px,11.5vw,48px);text-wrap:balance}
+  #contact>p{margin-top:16px;font-size:1rem;line-height:1.4}
+  #contact .actions{margin-top:22px}
+  #contact .direct{margin-top:12px}
+  main:has(#contact) + footer{gap:0;padding-block:12px max(12px,env(safe-area-inset-bottom))}
+  main:has(#contact) + footer span{margin-block:6px}
+}
+@media(max-width:650px) and (orientation:portrait) and (max-height:700px){
+  #contact{padding-bottom:12px}
+  #contact>p{margin-top:10px}
+  #contact .actions{margin-top:14px;gap:8px}
+  main:has(#contact) + footer{padding-top:4px}
+}
+@media(max-width:650px) and (orientation:portrait) and (max-height:640px){
+  /* The footer already provides email and WhatsApp links. */
+  #contact .direct{display:none}
+}
