@@ -410,7 +410,12 @@ to{clip-path:circle(113vmax at 50% var(--core));filter:brightness(1)}}
 #bar.reading{height:calc(66px + env(safe-area-inset-top))}
 #contact{padding-bottom:max(9svh,58px);height:95svh}
 #contact h2{font-size:clamp(3rem,7.5vw,8.4rem);line-height:1.02;max-width:13em}
-#contact .actions{margin-top:32px}
+#contact .actions{margin-top:32px;flex-wrap:wrap;gap:12px}
+@media(max-width:600px){
+  #contact .actions{flex-direction:column;width:min(100%,320px)}
+  #contact .actions .btn{width:100%}
+  #contact{height:auto;min-height:max(95svh,670px)}
+}
 #contact .direct{font-size:.94rem;color:#bac3d1}
 #contact #brief{padding-inline:36px}
 @media(max-width:800px){
