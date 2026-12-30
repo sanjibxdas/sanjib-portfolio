@@ -98,11 +98,16 @@
     if(ev.key==='ArrowRight')preview(index+1);
     if(ev.key==='ArrowLeft')preview(index-1);
   };
+  // The transparent viewer padding is part of the backdrop on small screens.
+  media.addEventListener('click',event=>{
+    if(event.target===media)viewer.close();
+  });
   for(const d of [viewer,inquiry]) {
     d.querySelector('.close').onclick=()=>d.close();
     d.addEventListener('cancel',()=>d.close());
     d.onclick=ev=>{
       if(ev.target!==d)return;
+      if(d===viewer)return viewer.close();
       const r=d.getBoundingClientRect();
       if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)d.close();
     };

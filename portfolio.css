@@ -203,7 +203,8 @@ body:has(dialog[open]){overflow:hidden}
 .photo .play{background:#0307108c}
 #about .copy,#services>div:last-child,#faq>div:last-child{min-width:0}
 .railnav{display:none}
-#viewer{overscroll-behavior:contain;max-height:97dvh}
+#viewer{overscroll-behavior:contain;max-height:97dvh;width:min(100%, max(440px, 54dvh))}
+#viewer #media video{width:auto;max-width:100%;aspect-ratio:9/16}
 #viewer .viewerbar{padding-inline:5px}
 #viewer .close{width:46px;height:46px}
 #media{touch-action:pan-y pinch-zoom;margin:12px auto}
